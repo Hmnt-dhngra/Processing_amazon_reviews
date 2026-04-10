@@ -1,0 +1,8 @@
+beautifulsoup4
+selenium
+webdriver-manager
+nltk
+scikit-learn
+ipykernel
+numpy
+pandas
